@@ -1,0 +1,1 @@
+Javadoc: https://hub.spigotmc.org/javadocs/bukkit/
